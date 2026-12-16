@@ -1,0 +1,32 @@
+[
+  {
+    "title": "A", 
+    "genre": "rock", 
+    "duration": 200, 
+    "bpm": 120
+  },
+  {
+    "title": "B", 
+    "genre": "rock", 
+    "duration": 400, 
+    "bpm": 140
+  },
+  {
+    "title": "C", 
+    "genre": "jazz", 
+    "duration": 180, 
+    "bpm": 90
+  },
+  {
+    "title": "D", 
+    "genre": "metal", 
+    "duration": 205, 
+    "bpm": 100
+  },
+  {
+    "title": "E", 
+    "genre": "jazz", 
+    "duration": 135, 
+    "bpm": 75
+  }
+]
